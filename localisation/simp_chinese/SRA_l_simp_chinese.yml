@@ -1,9 +1,9 @@
 ﻿l_simp_chinese:
 ###############################
- SRA_version:0 "1.6.0 「全军出击」"
- SRA_version_date:0 "2026.11.24"
- SRA_latest_update_info:0 "适配4.6。\n改进了 进攻方强制总陆军数量系数 的设计和实现。\n取消了星规组件的能量币维护费以改进性能。\n提升了星穹枢纽提供的海军容量，为其新增了船坞和跃迁功能。\n本地化改进。\n"
- SRA_history_update_info:0 ""
+ SRA_version:0 "1.6.1 「全军出击」"
+ SRA_version_date:0 "2026.12.16"
+ SRA_latest_update_info:0 "又修了一下星环基地。。。\n添加了星规意识形态和对应派系，默认不启用，要玩的找星规手动开。"
+ SRA_history_update_info:0 "适配4.6。\n改进了 进攻方强制总陆军数量系数 的设计和实现。\n取消了星规组件的能量币维护费以改进性能。\n提升了星穹枢纽提供的海军容量，为其新增了船坞和跃迁功能。\n本地化改进。\n"
  SRA_settings.title:0 "星规阵列-设置面板"
  SRA_settings.desc:0 "本界面提供对 星规阵列MOD 的设置调整功能，你可以随时在法令内重新打开此界面。\n\n§E当前版本：$SRA_version$§!\n§E正式更新时间：$SRA_version_date$§!\n\n§Y更新内容：§!\n§L$SRA_latest_update_info$§!§Y\n此版本历史更新内容：§!\n§L$SRA_history_update_info$§!"
  SRA_settings.exit:0 "关闭设置面板"
