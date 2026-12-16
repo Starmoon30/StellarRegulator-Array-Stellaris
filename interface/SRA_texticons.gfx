@@ -7,4 +7,8 @@ spriteTypes = {
 		name = "GFX_text_leader_trait_SRA_SD_Myth"
 		texturefile = "gfx/interface/icons/traits/SRA_leader/leader_trait_SRA_SD_Myth.dds"
 	}
+	spriteType = {
+		name = "GFX_text_civic_SRA_technology"
+		texturefile = "gfx/interface/icons/governments/civics/SRAtechnology.dds"
+	}
 }

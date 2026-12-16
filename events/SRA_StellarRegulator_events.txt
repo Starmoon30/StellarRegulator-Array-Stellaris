@@ -796,6 +796,23 @@ country_event = {
 		}
 	}
 	option = {
+		name = SRA_StellarRegulator.1010.c
+		trigger = {
+			ideologies_enabled = yes
+		}
+		allow = {
+			custom_tooltip = {
+				fail_text = SRA_StellarRegulator.1010.c.need_not_ideology
+				NOT = { exists = ideology }
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = SRA_StellarRegulator.1013
+			}
+		}
+	}
+	option = {
 		name = SRA_StellarRegulator_talk_return3
 		hidden_effect = { 
 			country_event = {
@@ -1032,6 +1049,132 @@ country_event = {
 		}
 		default_hide_option = yes
 	}
+}
+
+#启用意识形态
+country_event = {
+	id = SRA_StellarRegulator.1013
+	title = SRA_StellarRegulator
+	desc = SRA_StellarRegulator.1013.desc
+	is_triggered_only = yes
+	diplomatic = yes
+	force_open = yes
+	trigger = {
+		from = { 
+			OR = {
+				is_country_type = faction_SRA_StellarRegulator
+				is_same_value = ROOT
+			}
+		}
+		OR = {
+			has_country_flag = has_SRA_StellarRegulator_country
+			is_same_value = event_target:StellarRegulator_own_country
+		}
+	}
+
+	custom_gui = SRA_event_diplomacy_window
+	custom_gui_option = SRA_event_diplomacy_option
+	immediate = {
+		SRA_StellarRegulator_Cloth_n_portrait_5 = yes
+		set_variable = { which = SRA_diplomacy_bg value = 3 }
+		set_country_flag = StellarRegulator_engaged
+	}
+
+	after = {
+		hidden_effect = { 
+			remove_country_flag = StellarRegulator_engaged
+		}
+	}
+
+	option = {
+		name = SRA_StellarRegulator.1013.cancel
+		hidden_effect = { 
+			country_event = {
+				id = SRA_StellarRegulator.1010
+			}
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.militarist
+		icon = {
+			icon = GFX_ethics_militarist
+			text = ethic_militarist
+		}
+		create_SRA_tech_ideology = {
+			TYPE = militarist
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.pacifist
+		icon = {
+			icon = GFX_ethics_pacifist
+			text = ethic_pacifist
+		}
+		create_SRA_tech_ideology = {
+			TYPE = pacifist
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.materialist
+		icon = {
+			icon = GFX_ethics_materialist
+			text = ethic_materialist
+		}
+		create_SRA_tech_ideology = {
+			TYPE = materialist
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.spiritualist
+		icon = {
+			icon = GFX_ethics_spiritualist
+			text = ethic_spiritualist
+		}
+		create_SRA_tech_ideology = {
+			TYPE = spiritualist
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.authoritarian
+		icon = {
+			icon = GFX_ethics_authoritarian
+			text = ethic_authoritarian
+		}
+		create_SRA_tech_ideology = {
+			TYPE = authoritarian
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.egalitarian
+		icon = {
+			icon = GFX_ethics_egalitarian
+			text = ethic_egalitarian
+		}
+		create_SRA_tech_ideology = {
+			TYPE = egalitarian
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.xenophobe
+		icon = {
+			icon = GFX_ethics_xenophobe
+			text = ethic_xenophobe
+		}
+		create_SRA_tech_ideology = {
+			TYPE = xenophobe
+		}
+	}
+	option = {
+		name = SRA_StellarRegulator.1013.xenophile
+		icon = {
+			icon = GFX_ethics_xenophile
+			text = ethic_xenophile
+		}
+		create_SRA_tech_ideology = {
+			TYPE = xenophile
+		}
+	}
+
 }
 
 #技术指导

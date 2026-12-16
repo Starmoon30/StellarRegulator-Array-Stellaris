@@ -979,7 +979,7 @@ SRA_orbital_ring = {
 	possible_construction = {
 		always = no
 	}
-
+	is_orbital_ring = yes
 	is_designable = yes # black magic
 	num_target_locators = 1
 	is_space_station = no

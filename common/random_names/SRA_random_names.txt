@@ -1,0 +1,55 @@
+pop_faction_name_parts_list = {
+	key = "SRA_tech_faction_name_prefix"
+	parts = {
+		NAME_SRA_tech_faction_prefix_1 = 1
+		NAME_SRA_tech_faction_prefix_2 = 1
+	}
+}
+pop_faction_name_parts_list = {
+	key = "SRA_tech_faction_name_postfix"
+	parts = {
+		NAME_SRA_tech_faction_postfix_1 = 1
+		NAME_SRA_tech_faction_postfix_2 = 1
+		NAME_SRA_tech_faction_postfix_3 = 1
+	}
+}
+
+pop_faction_name_format = {
+	random_weight = { factor = 0 modifier = { add = 100 is_pop_faction_type = "SRA_tech_faction" } }
+	format = "{[This.Owner.GetSpeciesName] {<SRA_tech_faction_name_prefix> {<SRA_tech_faction_name_postfix>}}}"
+}
+
+ideology_name_parts_list = {
+	key = "SRA_tech_ideology_prefix"
+	parts = {
+		NAME_SRA_tech_ideology_prefix_1 = 1
+		NAME_SRA_tech_ideology_prefix_2 = 1
+	}
+}
+ideology_name_parts_list = {
+	key = "SRA_tech_ideology_postfix"
+	parts = {
+		NAME_SRA_tech_ideology_postfix_1 = 1
+		NAME_SRA_tech_ideology_postfix_2 = 1
+		NAME_SRA_tech_ideology_postfix_3 = 1
+		NAME_SRA_tech_ideology_postfix_4 = 1
+		NAME_SRA_tech_ideology_postfix_5 = 1
+	}
+}
+
+### STANDARD IDEOLOGIES
+
+# For Modifiers :
+# Root = Origin Country
+# From = Origin Country's founder species
+# This = Generated Ideology
+ideology_name_format = {
+	random_weight = {
+		factor = 0
+		modifier = {
+			add = 80000
+			root = { has_country_flag = SRA_tech_ideology }
+		}
+	}
+	format = "{SRA_tech_ideology_ajd_keyword {[From.GetAdj] <SRA_tech_ideology_prefix> <SRA_tech_ideology_postfix>}}"
+}

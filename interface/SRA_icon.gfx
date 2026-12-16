@@ -284,5 +284,29 @@ spriteTypes = {
 	#虚境超主
 	
 	spriteType = { name = "GFX_SRA_patron_Hidra_icon" texturefile = "gfx/interface/icons/patrons/SRA_patron_Hidra.dds" effectFile = "gfx/FX/buttonstate_onlydisable.shader" }
+
+	#意识形态
+	spriteType = {
+		name = "GFX_tenet_SRA_stability"
+		texturefile = "gfx/interface/icons/tenets/tenet_SRA_stability.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.shader"
+	}
+	spriteType = {
+		name = "GFX_tenet_SRA_leader_skill"
+		texturefile = "gfx/interface/icons/tenets/tenet_SRA_leader_skill.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.shader"
+	}
+	spriteType = {
+		name = "GFX_tenet_SRA_civilians_research"
+		texturefile = "gfx/interface/icons/tenets/tenet_SRA_civilians_research.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.shader"
+	}
+	spriteType = {
+		name = "GFX_tenet_SRA_border_friction"
+		texturefile = "gfx/interface/icons/tenets/tenet_SRA_border_friction.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.shader"
+	}
+
+
 }
 

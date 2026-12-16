@@ -1,0 +1,232 @@
+#tenet_example = {
+#	ethics = {}			# List of possible ethics an ideology should have to select this tenet. An empty list means it can be selected by any ideology
+#	potential = {}		# Conditions for the tenet to apply. Scope is country, From is ideology
+#	priority = high/low/default	# Determines tenet's priority during roll selection. High prio tenets are always selected, while low prio are selected only when no other tenets are available.
+#	source_civic = x	# If set, will display the icon of this civic/origin in the tenet selection window
+#	first_tier = 1		# The tiers of this tenet will begin at this tier (optional, default TENET_TIER_MIN)
+#	on_unlock = {}		# Effect triggered when this tenet unlocks (contains variable local_tenet_tier for the current tier for description)
+#	on_lock = {}		# Effect triggered when this tenet is lost (contains variable local_tenet_tier for the current tier for description)
+#	tier = {			# Tenet tiers (add as much as required) (every modifier contains variable local_tenet_tier for the current tier for description)
+#		triggered_country_modifier = {}		# Modifiers applied to the adopting country when this tier is active
+#		# The next triggered modifiers have a From scope, containing the owner of the scoped planet/system/pop_group, even if the planet/system/pop_group is invalid
+#		triggered_colony_modifier = {}		# Modifiers applied to the adopting country's colonies, inside the ideology, when this tier is active
+#		triggered_system_modifier = {}		# Modifiers applied to the adopting country's systems, inside the ideology, when this tier is active
+#		triggered_pop_group_modifier = {}	# Modifiers applied to the pop groups following the ideology, if adopted by their owner, when this tier is active
+#	}
+#	swappable_data = {}	# Allows for alternative visuals and localization based on given triggers. Supports name, desc and source_civic
+#}
+
+#==========================
+# General
+#==========================
+
+tenet_SRA_stability = {
+	first_tier = 1
+	priority = high
+	source_civic = civic_SRAtechnology
+	potential = {
+		from = {
+			has_ideology_flag = SRA_tech_ideology
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			planet_stability_add = 100
+			planet_crime_mult = -1
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			planet_stability_add = 100
+			planet_crime_mult = -1
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			planet_stability_add = 100
+			planet_crime_mult = -1
+		}
+	}
+}
+
+tenet_SRA_leader_skill = {
+	first_tier = 1
+	priority = high
+	source_civic = civic_SRAtechnology
+	potential = {
+		from = {
+			has_ideology_flag = SRA_tech_ideology
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			leader_skill_add = 10
+			species_leader_exp_gain = 1
+			negative_leader_traits_species = -10
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			leader_skill_add = 10
+			species_leader_exp_gain = 1
+			negative_leader_traits_species = -10
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			leader_skill_add = 10
+			species_leader_exp_gain = 1
+			negative_leader_traits_species = -10
+		}
+	}
+}
+
+
+tenet_SRA_civilians_research = {
+	first_tier = 1
+	priority = high
+	source_civic = civic_SRAtechnology
+	potential = {
+		from = {
+			has_ideology_flag = SRA_tech_ideology
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			district_automated_workforce = 1
+			bonus_automated_workforce_mult = 5
+			planet_automated_jobs_upkeep_mult = -1
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = no
+			}
+			planet_civilians_physics_research_produces_add = 4
+			planet_civilians_society_research_produces_add = 4
+			planet_civilians_engineering_research_produces_add = 4
+			planet_civilians_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = yes
+				is_wilderness_empire = no
+			}
+			planet_maintenance_drones_physics_research_produces_add = 4
+			planet_maintenance_drones_society_research_produces_add = 4
+			planet_maintenance_drones_engineering_research_produces_add = 4
+			planet_maintenance_drones_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_wilderness_empire = yes
+			}
+			all_technology_research_speed = 1
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			district_automated_workforce = 1
+			bonus_automated_workforce_mult = 5
+			planet_automated_jobs_upkeep_mult = -1
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = no
+			}
+			planet_civilians_physics_research_produces_add = 4
+			planet_civilians_society_research_produces_add = 4
+			planet_civilians_engineering_research_produces_add = 4
+			planet_civilians_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = yes
+				is_wilderness_empire = no
+			}
+			planet_maintenance_drones_physics_research_produces_add = 4
+			planet_maintenance_drones_society_research_produces_add = 4
+			planet_maintenance_drones_engineering_research_produces_add = 4
+			planet_maintenance_drones_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_wilderness_empire = yes
+			}
+			all_technology_research_speed = 1
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			district_automated_workforce = 1
+			bonus_automated_workforce_mult = 5
+			planet_automated_jobs_upkeep_mult = -1
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = no
+			}
+			planet_civilians_physics_research_produces_add = 4
+			planet_civilians_society_research_produces_add = 4
+			planet_civilians_engineering_research_produces_add = 4
+			planet_civilians_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_gestalt = yes
+				is_wilderness_empire = no
+			}
+			planet_maintenance_drones_physics_research_produces_add = 4
+			planet_maintenance_drones_society_research_produces_add = 4
+			planet_maintenance_drones_engineering_research_produces_add = 4
+			planet_maintenance_drones_trade_produces_add = 4
+		}
+		triggered_country_modifier = {
+			potential = {
+				is_wilderness_empire = yes
+			}
+			all_technology_research_speed = 1
+		}
+	}
+}
+
+
+tenet_SRA_border_friction = {
+	first_tier = 1
+	priority = high
+	source_civic = civic_SRAtechnology
+	potential = {
+		from = {
+			has_ideology_flag = SRA_tech_ideology
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			country_border_friction_mult = -1
+			country_trust_growth = 1
+			intel_decryption_add = 10
+			intel_encryption_add = 10
+			add_base_country_intel = 100
+			empire_size_penalty_mult = -0.5
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			country_border_friction_mult = -1
+			country_trust_growth = 1
+			intel_decryption_add = 10
+			intel_encryption_add = 10
+			add_base_country_intel = 100
+			empire_size_penalty_mult = -0.5
+		}
+	}
+	tier = {
+		triggered_country_modifier = {
+			country_border_friction_mult = -1
+			country_trust_growth = 1
+			intel_decryption_add = 10
+			intel_encryption_add = 10
+			add_base_country_intel = 100
+			empire_size_penalty_mult = -0.5
+		}
+	}
+}

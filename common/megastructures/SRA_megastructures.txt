@@ -434,8 +434,6 @@ SRA_orbital_ring_megastructure_0 = {
 	show_in_outliner = no
 	build_time = 720
 
-	starbase = starbase_level_SRA_orbital_ring
-
 	resources = {
 		category = megastructures
 		cost = {
@@ -465,13 +463,7 @@ SRA_orbital_ring_megastructure_0 = {
 		planet_possible = {
 			custom_tooltip = {
 				fail_text = "SRA_requires_orbital_ring"
-				exists = orbital_defence
-				orbital_defence = {
-				exists = starbase
-				starbase = {
-					has_starbase_size >= orbital_ring_tier_1
-					}
-				}
+				SRA_has_upgradable_orbital_ring = yes
 			}
 		}
 	}
@@ -482,32 +474,25 @@ SRA_orbital_ring_megastructure_0 = {
 		factor = 15
 	}
 
-	# on_build_start = {}
-	# on_build_cancel = {}
-
 	on_build_complete = {
 		fromfrom.planet = {
-			orbital_defence = {
-				fleet = {
-					delete_fleet = this
-				}
-			}
-			add_modifier = {
-				modifier = planet_SRA_orbital_ring_Buff_1
-			}
 			if = {
-				limit = { has_orbital_station = yes }
-				orbital_station = {
-					dismantle = yes
+				limit = {
+					is_owned_by = from
+					SRA_has_upgradable_orbital_ring = yes
 				}
-			}
-			create_starbase = {
-				size = SRA_orbital_ring
-				owner = FROM
-				#module = <starbase_module>
-				#building = <starbase_building>
-				effect = {
-					set_ship_construction_type = starbase_shipyard
+				delete_fleet = orbital_defence
+				create_starbase = {
+					size = SRA_orbital_ring
+					owner = FROM
+					#module = <starbase_module>
+					#building = <starbase_building>
+					effect = {
+						set_ship_construction_type = starbase_shipyard
+					}
+				}
+				add_modifier = {
+					modifier = planet_SRA_orbital_ring_Buff_1
 				}
 			}
 		}

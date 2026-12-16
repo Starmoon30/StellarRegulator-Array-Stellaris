@@ -1,0 +1,51 @@
+﻿l_simp_chinese:
+
+ civic_SRA_technology_texticon: "£civic_SRA_technology£"
+
+
+ SRA_tech_faction: "星规技术解放派"
+ pft_SRA_tech_faction: "$SRA_tech_faction$"
+ pft_SRA_tech_faction_desc: "掌握一切信息与思维，经由无穷组合与再组合，解答一切发现与未被发现之问题。在此等壮丽之造物之下，我们已从命运的缰绳中解放，得以垂眸于我们真正的生活。"
+
+ SRA_faction_demand_1: "回归人本"
+ SRA_faction_demand_1_unfulfilled: "§B需要星规技术§!"
+ SRA_faction_demand_1_desc: "重新关注自己的生活，而非被无止境的增长所奴役。"
+ SRA_faction_demand_2: "接纳极效"
+ SRA_faction_demand_2_unfulfilled: "§B需要星规技术§!"
+ SRA_faction_demand_2_desc: "将短视和无知的决策从帝国中剔除，由真正的智慧指引我们。"
+ SRA_faction_demand_3: "承认局限"
+ SRA_faction_demand_3_unfulfilled: "§B需要星规技术§!"
+ SRA_faction_demand_3_desc: "个体的局限性是毋庸置疑的事实，既然我们仍然如此存在，我们就自然无法做到最好。"
+
+ format.pop_faction.SRA_tech_faction: "[This.Owner.GetSpeciesName]  <SRA_tech_faction_name_prefix> <SRA_tech_faction_name_postfix>"
+ NAME_SRA_tech_faction_prefix_1: "星规技术"
+ NAME_SRA_tech_faction_prefix_2: "星规技术"
+
+ NAME_SRA_tech_faction_postfix_1: "协会"
+ NAME_SRA_tech_faction_postfix_2: "协定"
+ NAME_SRA_tech_faction_postfix_3: "秩序"
+
+ SRA_tech_ideology_ajd_keyword: "$1$  $2$ $3$"
+ NAME_SRA_tech_ideology_prefix_1: "星规技术"
+ NAME_SRA_tech_ideology_prefix_2: "星规技术"
+
+ NAME_SRA_tech_ideology_postfix_1: "解放运动"
+ NAME_SRA_tech_ideology_postfix_2: "思想运动"
+ NAME_SRA_tech_ideology_postfix_3: "协调阵线"
+ NAME_SRA_tech_ideology_postfix_4: "理性主义"
+ NAME_SRA_tech_ideology_postfix_5: "规划理论"
+
+ STRENGTH_FROM_civic_SRAtechnology: "星规技术已激活"
+ abandoning_FROM_civic_SRAtechnology: "§R总有别的办法§!"
+
+ tenet_SRA_stability: "永恒秩序"
+ tenet_SRA_stability_desc: "历史已经终结，秩序将永恒维系，此前如此，此后亦然。"
+
+ tenet_SRA_leader_skill: "无垠智慧"
+ tenet_SRA_leader_skill_desc: "任何人皆可调度前所未有的庞大思维为自己所用，怎样的目的都能由精妙的手段抵达。"
+
+ tenet_SRA_civilians_research: "有界无限"
+ tenet_SRA_civilians_research_desc: "我们想知道更多，我们想见到更多，向我们展示吧，向所有人展示吧。"
+
+ tenet_SRA_border_friction: "无声怜悯"
+ tenet_SRA_border_friction_desc: "我们怜悯你们的无知，而你们甚至不会知晓这一点。"

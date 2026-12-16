@@ -1,0 +1,18 @@
+﻿l_english:
+ civic_SRA_technology_texticon: "£civic_SRA_technology£"
+
+ SRA_tech_faction: "Stellar Regulator Technological Liberation Faction"
+ pft_SRA_tech_faction: "$SRA_tech_faction$"
+ pft_SRA_tech_faction_desc: "By mastering all information and thought and combining them in endlessly new ways, we can answer every question, asked and unasked. With this magnificent creation, we are freed from the reins of fate and can turn our attention to the lives we truly wish to lead."
+
+ SRA_tech_faction_name_format: "$1$ Stellar Regulator Technology $2$"
+ NAME_SRA_tech_faction_postfix_1: "Association"
+ NAME_SRA_tech_faction_postfix_2: "Accord"
+ NAME_SRA_tech_faction_postfix_3: "Order"
+
+ SRA_tech_ideology_ajd_keyword: "$1$ Stellar Regulator Technology $2$"
+ NAME_SRA_tech_ideology_postfix_1: "Liberation Movement"
+ NAME_SRA_tech_ideology_postfix_2: "Intellectual Movement"
+ NAME_SRA_tech_ideology_postfix_3: "Coordination Front"
+ NAME_SRA_tech_ideology_postfix_4: "Rationalism"
+ NAME_SRA_tech_ideology_postfix_5: "Planning Theory"

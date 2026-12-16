@@ -1,3 +1,14 @@
+SRA_has_upgradable_orbital_ring = {
+	exists = orbital_defence
+	orbital_defence.starbase? = {
+		OR = {
+			is_ship_size = orbital_ring_tier_1
+			is_ship_size = orbital_ring_tier_2
+			is_ship_size = orbital_ring_tier_3
+		}
+	}
+}
+
 SRA_is_SRA_ship_size = {
 	OR = {
 		is_ship_size = SRA_Barrier_Main_Station

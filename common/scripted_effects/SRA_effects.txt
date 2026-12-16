@@ -120,3 +120,14 @@ SRA_clear_ship_damage_reduction_mult = {
 	}
 
 }
+create_SRA_tech_ideology = {
+	optimize_memory
+	hidden_effect = {
+		set_country_flag = SRA_tech_ideology
+		set_country_flag = ideology_initiated
+		create_ideology = {
+			type = SRA_tech_$TYPE$
+		}
+		remove_country_flag = SRA_tech_ideology
+	}
+}
